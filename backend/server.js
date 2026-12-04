@@ -495,7 +495,6 @@ app.get("/tv/chamada", (req, res) => {
 // ========================================
 // INICIAR SERVIDOR
 // ========================================
-
-app.listen(PORT, () => {
-    console.log(`🏥 Sistema Hospitalar rodando em http://localhost:${PORT}`);
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`🏥Sistema Hospitalar rodando na porta ${PORT}`));
 });
